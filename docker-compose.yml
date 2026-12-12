@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: myv-postgres
+    environment:
+      POSTGRES_DB: myv
+      POSTGRES_USER: myv
+      POSTGRES_PASSWORD: myv_dev_password
+    ports:
+      - "5433:5432"
+    volumes:
+      - myv-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U myv -d myv"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  myv-pgdata:

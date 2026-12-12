@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MYV.Api/MYV.Api.csproj" />
+    <Project Path="src/MYV.Entities/MYV.Entities.csproj" />
+    <Project Path="src/MYV.Repository/MYV.Repository.csproj" />
+    <Project Path="src/MYV.Services/MYV.Services.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MYV.IntegrationTests/MYV.IntegrationTests.csproj" />
+    <Project Path="tests/MYV.UnitTests/MYV.UnitTests.csproj" />
+  </Folder>
+</Solution>
